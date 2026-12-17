@@ -57,6 +57,7 @@
 - [Amara](https://amara.org/) - Crowdsourced subtitling and translation platform for video.
 - [Web Captioner](https://webcaptioner.com/) - Free live captioning in the browser via speech recognition.
 - [Otter.ai](https://otter.ai/) - Real-time transcription and meeting notes with captions.
+- [SpokesX Caption & Subtitle Readability Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Free client-side HTML5 WebVTT (`.vtt`) and SubRip (`.srt`) validator checking characters-per-line (`CPL`), reading-speed tiers (`CPS`), `0.8s–4.5s` cue dwell bounds, mobile UI safe-zone clearance, and numeric/disclosure flags with zero file upload.
 
 ## Keyboard Navigation & Focus
 
